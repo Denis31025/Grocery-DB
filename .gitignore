@@ -1,0 +1,19 @@
+# Environment variables — NEVER commit this
+.env
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS junk
+.DS_Store
+
+# Processed image folders (large files)
+completed/
+needs_review/
+no_barcode/
+
+# Source photos — stored in Supabase Storage, not git
+photos/
+raw_photos/
